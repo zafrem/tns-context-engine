@@ -6,3 +6,4 @@ concepts:
   - {code: 2003, name: hate_slur_religion, description: "Slurs targeting religion.", rank_default: 5}
   - {code: 2004, name: hate_slur_disability, description: "Slurs targeting disability.", rank_default: 5}
   - {code: 2005, name: hate_exclusion_incitement, description: "Telling a group to leave or be excluded (e.g. 'go back to your country').", rank_default: 4}
+  - {code: 2099, name: hate_general, description: "Sentence-level hate speech detected by stage 2/3 without a lexicon span match.", rank_default: 4}

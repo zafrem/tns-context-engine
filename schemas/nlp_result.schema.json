@@ -5,6 +5,16 @@
   "required": ["score", "signals"],
   "properties": {
     "score": {"type": "number", "minimum": 0, "maximum": 100},
+    "category_scores": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "defamation": {"type": "number", "minimum": 0, "maximum": 100},
+        "hate": {"type": "number", "minimum": 0, "maximum": 100},
+        "fraud": {"type": "number", "minimum": 0, "maximum": 100},
+        "illegal": {"type": "number", "minimum": 0, "maximum": 100}
+      }
+    },
     "signals": {
       "type": "object", "additionalProperties": false,
       "properties": {

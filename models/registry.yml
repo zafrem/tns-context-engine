@@ -1,18 +1,74 @@
 schema_version: 1
 models:
+  nlp.context.en:
+    kind: nlp
+    stage: 2
+    lang: [en]
+    hf_repo: null
+    revision: null
+    sha256: c00fd3088e727802f812fa9d19fdb48fa64ad186850a98a1149a2fbad9eb4ce0
+    format: onnx
+    input_contract: schemas/nlp_request.schema.json
+    output_contract: schemas/nlp_result.schema.json
+    prompt_template: null
+    min_schema_version: 1
+    trained_on: "Davidson train split (50% hash split) + en gold dev"
+    status: planned
   nlp.context.ko:
     kind: nlp
     stage: 2
     lang: [ko]
     hf_repo: null
     revision: null
-    sha256: null
+    sha256: 7f4833366427de7014f8df90d7407541fa0389e64320853c79f2b5f2726b651b
     format: onnx
     input_contract: schemas/nlp_request.schema.json
     output_contract: schemas/nlp_result.schema.json
     prompt_template: null
     min_schema_version: 1
-    trained_on: null
+    trained_on: "BEEP! train split (50% hash split) + ko gold dev"
+    status: planned
+  nlp.context.ja:
+    kind: nlp
+    stage: 2
+    lang: [ja]
+    hf_repo: null
+    revision: null
+    sha256: 01be65ab284f74afabbf4bfe20c311496c6da0a9269cfd494dcfdf3ebe440868
+    format: onnx
+    input_contract: schemas/nlp_request.schema.json
+    output_contract: schemas/nlp_result.schema.json
+    prompt_template: null
+    min_schema_version: 1
+    trained_on: "LLM-jp Toxicity train split (50% hash split) + ja gold dev"
+    status: planned
+  nlp.context.zh-hans:
+    kind: nlp
+    stage: 2
+    lang: [zh-hans]
+    hf_repo: null
+    revision: null
+    sha256: cb05f08a359d14e39d7627120a674623f52c6207ffe2624b90ba6182a56a18b4
+    format: onnx
+    input_contract: schemas/nlp_request.schema.json
+    output_contract: schemas/nlp_result.schema.json
+    prompt_template: null
+    min_schema_version: 1
+    trained_on: "COLD train split (50% hash split) + zh-hans gold dev"
+    status: planned
+  nlp.context.zh-hant:
+    kind: nlp
+    stage: 2
+    lang: [zh-hant]
+    hf_repo: null
+    revision: null
+    sha256: f9fd4ce67a8a29d432a8973a9b6736700aae25dac4ee0e8409bf1a86b9fca4c9
+    format: onnx
+    input_contract: schemas/nlp_request.schema.json
+    output_contract: schemas/nlp_result.schema.json
+    prompt_template: null
+    min_schema_version: 1
+    trained_on: "COLD train split converted via OpenCC s2twp + zh-hant gold dev"
     status: planned
   llm.judge.fraud.en:
     kind: llm

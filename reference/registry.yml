@@ -4,11 +4,13 @@ codes:
   defamation_insult: 1001
   defamation_false_accusation: 1002
   defamation_doxxing_threat: 1003
+  defamation_general: 1099
   hate_slur_ethnic: 2001
   hate_slur_gender: 2002
   hate_slur_religion: 2003
   hate_slur_disability: 2004
   hate_exclusion_incitement: 2005
+  hate_general: 2099
   fraud_investment_scam: 3001
   fraud_phishing: 3002
   fraud_romance_scam: 3003
